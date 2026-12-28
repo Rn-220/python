@@ -9,11 +9,13 @@ def AgeInput():
         return LatestAge,NowAge
     except Exception as message:
         print(f"{message},请输入数字")
-        return AgeInput()
+        return 100,0
 
 def main():
     LatestAge,NowAge = AgeInput()
+    while LatestAge == 100 and NowAge == 0:
+        LatestAge,NowAge = AgeInput()
     print(m.log(NowAge/4)/m.log(LatestAge/4)*100,"%",sep="")
 
-if "__name__" == "__main__":
+if __name__ == "__main__":
     main()

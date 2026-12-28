@@ -4,8 +4,12 @@ def is_even():
         return True
     else:
         return False
-while True:
-    if is_even() == False:
-        print("这个数字是奇数")
-    else:
-        print("这个数字是偶数")
+def main():
+    while True:
+        if is_even() == False:
+            print("这个数字是奇数")
+        else:
+            print("这个数字是偶数")
+
+if __name__ == "__main__":
+    main(}

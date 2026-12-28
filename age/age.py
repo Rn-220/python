@@ -10,8 +10,10 @@ def AgeInput():
     except Exception as message:
         print(f"{message},请输入数字")
         return AgeInput()
+
 def main():
     LatestAge,NowAge = AgeInput()
     print(m.log(NowAge/4)/m.log(LatestAge/4)*100,"%",sep="")
 
-main()
+if "__name__" == "__main__":
+    main()

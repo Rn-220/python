@@ -1,8 +1,11 @@
 def is_even():
     num = int(input("请输入数字"))
     if num % 2 == 0:
-        print(True)
+        return True
     else:
-        print(False)
+        return False
 while True:
-    is_even()
+    if is_even() == False:
+        print("这个数字是奇数")
+    else:
+        print("这个数字是偶数")

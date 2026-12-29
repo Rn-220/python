@@ -12,4 +12,8 @@ def main():
             print("这个数字是偶数")
 
 if __name__ == "__main__":
-    main(}
+    try:
+        main()
+    except Exception as message:
+        print(message,"退出")
+        exit(1)
